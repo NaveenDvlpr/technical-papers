@@ -23,3 +23,40 @@ We use scale property to increase the size of the element.
 * `skew` combination of both `skewX` and `skewY`.
 
 We can combine the transform properties.
+
+
+### Animations
+We can create an animation by using the keyframe rules.
+
+```CSS
+#item {
+    animation-name: slideLeft;
+    animation-duration: 1s;
+    animation-iteration-count: infinite;
+    animation-direction: normal;
+    animation-play-state: paused/running;
+    animation-timing-function: ease-in-out;
+}
+
+@keyframes slideLeft {
+    from(transform: translateX(100px))
+}
+
+@keyframes slideRight {
+    to(transform: translateX(300%))
+}
+
+@keyframes slideUp {
+    from(transform: translateY(300%))
+}
+
+@keyframes slideDown {
+    to(transform: translateY(300%))
+}
+
+@keyframes rotate {
+    100%(transform: rotateX(360deg))
+}
+```
+
+We can achieve cool effects in the website by declaring animations in the pseudo classes.
