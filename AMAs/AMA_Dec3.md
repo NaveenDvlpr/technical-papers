@@ -6,7 +6,7 @@
  
 ### Kummari Amaresh: different way to declare a variable in JavaScript
 * Using `var`, global scoped.
-* Using `let` and 'const`, block scoped.
+* Using `let` and `const`, block scoped.
 
 ### Kuppireddy Sivashankara Reddy: what are the different data types in JavaScript
 * String
