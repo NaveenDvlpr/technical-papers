@@ -141,7 +141,7 @@ console.log(symbol1 === symbol2 ? true : false);
 * Block Scope - Scope created using a pair of curly braces `{}`.
 * Function Scope - Scope created by a function.
 
-**Scope** of a variable is the region where the variable is visible and accessible and the time of the variable. It resolves naming conflicts by determining the visibility and lifetime of the variables.
+**Scope** of a variable is the region where the variable is visible and accessible. It resolves naming conflicts by determining the visibility and lifetime of the variables.
 
 ```js
 let num = 100;
