@@ -58,7 +58,7 @@ console.log(Boolean(value2));
 ````
 
 ### null
-`null` represts a reference for invalid or non-existing object or memory address. During DOM manipulations and regex matching we may encounter `null` when no output is returned.
+`null` represents a reference for invalid or non-existing object or memory address. During DOM manipulation and regex matching we may encounter `null` when no output is returned.
 
 ```js
 let myNull = null;
@@ -202,7 +202,7 @@ console.log(power);
 ```
 
 ### let, var, const
-These JavaScript keywords are used to declare the variables. `var` is the older version of declaring the variables. `let` and `const` are new version of variable declaration defined in ES6.
+These JavaScript keywords are used to declare variables. `var` is the older version of declaring the variables. `let` and `const` are new version of variable declaration defined in ES6.
 
 **Differences**
 `var`
@@ -219,7 +219,7 @@ These JavaScript keywords are used to declare the variables. `var` is the older 
 * Block scoped
 * Hoisted without any value
 * Cannot be accessed before declaration.
-* Doesn't supprot redeclaration or reintialization.
+* Doesn't support redeclaration or reintialization.
 
 ```js
 var director = "Rajamouli";
