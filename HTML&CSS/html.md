@@ -126,3 +126,6 @@ Internal navigation
 ```HTML
 <a href="#id_of_the_section">
 ```
+
+### References
+[HTML&CSS - Shay Howe](https://learn.shayhowe.com/)

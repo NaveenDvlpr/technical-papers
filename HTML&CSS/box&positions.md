@@ -78,3 +78,7 @@ Fixed position elements are fixed positioned in a web page. Fixed position eleme
 
 ### Sticky
 It is a mix of relative and fixed positions. When we scroll the element stays top of the page when it moves outside of its layout.
+
+### References
+[MDN CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[CSS Positions Video](https://www.youtube.com/watch?v=jx5jmI0UlXU)

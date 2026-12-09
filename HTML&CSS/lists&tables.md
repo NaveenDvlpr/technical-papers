@@ -83,3 +83,7 @@ Align attribute aligns the text in a specified manner.
 </table>
 
 ```
+
+### References
+[HTML&CSS - Shay Howe](https://learn.shayhowe.com/)
+[MDN HTML](https://developer.mozilla.org/en-US/docs/Web/HTML)

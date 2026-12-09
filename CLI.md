@@ -69,3 +69,6 @@ up arrow --> next command
 ctrl+c(SIGINT) --> terminate an ongoing process  
 ctrl+z(SIGABRT) --> suspend an ongoing process  
 nano --> Text editor in the terminal
+
+[MB - LMS](https://github.com/mountblue/python-django-path/blob/master/dev-basics/2.%20cli.md)
+[CLI video](https://www.youtube.com/watch?v=uwAqEzhyjtw&pp=ygUDY2xp)

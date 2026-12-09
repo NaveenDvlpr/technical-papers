@@ -30,3 +30,10 @@ CDN offloading: in the context of Peer-to-Peer CDN, a mechanism to help deliver 
 ### Case study(Giphy)
 
 Giphy servies 10 billion media content every day to its users. This is done using a CDN. Serving images and videos is a big challenge when we consider their size compared to text based data. CDN caches images, videos and other static data. CDN will also store thie responses. They will not store API responses like authentication. API responses which are very static in nature are store in CDN servers. Since CDN servers are distributed across the globe. This makes the end user experience seamless. Every edge server has its own cache. Whenever there is a cache miss the edge servers will contact the origin server for the information. This can increase the load on the origin server. To reduce it, CDNs use origin shield servers. Orgin shield servers interactly directly with origin and they cache their data. Now, edge servers can interact with origin shield servers. This reduces the load on the origin server. Shields are only few in number. Giphy maintains route specific TTL. It maintains response oriented caching.
+
+### References
+[CDN - Wikipedia](https://en.wikipedia.org/wiki/Content_delivery_network)
+[CDN - Cloudflare](https://www.cloudflare.com/learning/cdn/what-is-a-cdn/)
+[CDN - video1](https://www.youtube.com/watch?v=nhhfSBm6v4A&pp=ygUDY2Ru)
+[CDN - video2](https://www.youtube.com/watch?v=4pd5FgTluCM&pp=ygUDY2Ru)
+[Giphy - CDN study](https://www.youtube.com/watch?v=-bo7oVejgRM&pp=ygUJY2RuIGdpcGh5)

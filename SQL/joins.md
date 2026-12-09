@@ -34,3 +34,6 @@ Have datatype appropriate default values instead of NULL>
 ```
 SELECT column1, column2, ... FROM table_name WHERE coulumn IS/IS NOT NULL AND/OR other_condition(s);
 ```
+
+### References
+[w3schools join](https://www.w3schools.com/sql/sql_join.asp)

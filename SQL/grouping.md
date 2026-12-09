@@ -116,3 +116,6 @@ Any expresions in the SELECT part of the query are finally computed.
 It has access to the aliases in the SELECT query.
 **LIMIT/OFFSET**
 Rows that fall outside of the range specified by the LIMIT and OFFSET are discarded.
+
+### Reference
+[Group By](https://www.youtube.com/watch?v=zgYqUP_PhQo&pp=ygUMc3FsIGdyb3VwIGJ5)

@@ -64,5 +64,6 @@ a.remove(1) # removes the firt occurence of the value
 a.pop(2) # removes the element at index 2
 ```
 
-Slicing and searching is same as strings.
-Methods are similar as list methods.
+
+### References
+[GFG - Strings](https://www.geeksforgeeks.org/python/python-string/)

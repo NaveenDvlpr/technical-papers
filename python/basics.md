@@ -169,3 +169,6 @@ for key in d:
 for value in d.values():
     print(value)
 ```
+
+### References
+[Python - video tutorials](https://www.youtube.com/watch?v=QXeEoD0pB3E&list=PLsyeobzWxl7poL9JTVyndKe62ieoN-MZ3)

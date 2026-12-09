@@ -215,3 +215,6 @@ These properties are used to align the content of the grid in both horizontal an
 
 ### auto-fit
 The `auto-fit` keyword will makes the items auto fit creating a new row or column making it responsive.
+
+### References
+[MDN CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)

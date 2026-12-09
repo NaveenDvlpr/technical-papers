@@ -145,3 +145,6 @@ CSS using repetitive rem for inner children.
 
 Output:
 ![rem_demo](../img/css/rem_demo.png)
+
+### References 
+[MDN CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)

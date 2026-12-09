@@ -67,3 +67,6 @@ SHOW TRIGGERS;
 
 ### Locking mechanism
 It is a way that the SQL Server manages the transaction concurrency and it ensures the integrity of the data in the database, as it force every transaction to pass the ACID test.
+
+### References
+[DBMS - Video Tutorials](https://www.youtube.com/watch?v=kBdlM6hNDAE&list=PLxCzCOWd7aiFAN6I8CuViBuCdJgiOkT2Y)

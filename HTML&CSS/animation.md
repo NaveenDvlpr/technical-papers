@@ -60,3 +60,7 @@ We can create an animation by using the keyframe rules.
 ```
 
 We can achieve cool effects in the website by declaring animations in the pseudo classes.
+
+### References
+[CSS transformations](https://www.youtube.com/watch?v=qdeIy9_fbxE)
+[CSS animations video](https://www.youtube.com/watch?v=u_GIT5MJAtc)

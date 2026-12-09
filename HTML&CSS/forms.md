@@ -141,3 +141,6 @@ The button element is used to submit the form when the user click on it but the 
     <button type="reset">Reset</button>
     <button type="submit">Submit</button>
 ```
+### References
+[HTML&CSS - Shay Howe](https://learn.shayhowe.com/)
+[MDN HTML](https://developer.mozilla.org/en-US/docs/Web/HTML)
