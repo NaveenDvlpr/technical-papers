@@ -37,7 +37,8 @@ try {
   console.log(message2);
 } catch(err) {
    console.error(err);
-}```
+}
+```
 
 
 ### Kuppireddy Sivashankara Reddy: Difference between DOM and CSSOM
