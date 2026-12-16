@@ -55,7 +55,9 @@ getUserData(1).then((user) => {
   console.log(res);
 }).catch((err) => {
   console.error(err);
-})```
+})
+```
+
 
 ### How to Consume Multiple Promises Using Promise.all()
 If we have more than one async operations which are independant of each other. It is better to use the Promise.all(). Promise.all() observes the promises you pass to it. The asynchronous operations generally start when those promises are created, not when Promise.all() is called. Parallel execution time is lesser than sequential execution.
