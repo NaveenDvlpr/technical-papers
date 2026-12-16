@@ -1,7 +1,9 @@
 # Multiple Promises Consumption & Error Handling in Promises
 
 ### How to Consume Multiple Promises by Chaining
-We can consume mutliple promises as a chain by returning the promise result of an intermediate operation in each then block. This way of consumption is sequential which means that the actions need to be performed are ordered.
+* We can consume mutliple promises as a chain by returning the promise result of an intermediate operation in each then block. 
+* This way of consumption is sequential which means that the actions need to be performed are ordered.
+* Promise adoption - If you resolve a promise with another promise, the outer promise waits for the inner promise and adopts its eventual state.
 
 **Example**
 ```js
@@ -140,7 +142,25 @@ Promise.reject(new Error("Fuel empty..."))
     throw new Error("System crashing...")
   }).catch((err) => {
     console.log(err.message);
-  })```
+  })
+
+getUserData(-1).then((user) => {
+  return processUserData(user);
+}).catch((err) => {
+  console.error(err);
+  return getUserData(1);
+}).then((user) => {
+  return processUserData(user);
+}).then((message) => {
+  return saveMessage(message);
+}).then((res) => {
+  console.log(res);
+}).catch((err) => {
+  console.error(err);
+})
+
+
+```
 
 ### References
 [MDN Promises](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)
